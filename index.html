@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPC Visualization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Inter-Process Communication Visualization</h1>
+        <div id="controls">
+            <div class="process-selection">
+                <select id="sourceProcess">
+                    <option value="1">Process 1</option>
+                    <option value="2">Process 2</option>
+                </select>
+                <span>→</span>
+                <select id="targetProcess">
+                    <option value="2">Process 2</option>
+                    <option value="1">Process 1</option>
+                </select>
+            </div>
+            <input type="text" id="messageInput" placeholder="Enter message to send" class="message-input">
+            <button id="sendBtn">Send Message</button>
+            <button id="startBtn">Start Simulation</button>
+            <button id="resetBtn">Reset</button>
+            <select id="ipcType">
+                <option value="pipe">Named Pipe</option>
+                <option value="messageQueue">Message Queue</option>
+                <option value="sharedMemory">Shared Memory</option>
+            </select>
+        </div>
+        <canvas id="canvas" width="800" height="400"></canvas>
+        <div id="log">
+            <h3>Event Log</h3>
+            <div id="logContent"></div>
+        </div>
+    </div>
+    <script src="script3.js"></script>
+</body>
+</html>
